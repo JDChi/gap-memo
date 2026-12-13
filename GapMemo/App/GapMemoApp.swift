@@ -5,10 +5,25 @@ enum GapMemoApp {
     @MainActor
     static func main() {
         let application = NSApplication.shared
+        // Copies launched from different folders share the same notes and hover region.
+        guard !hasEarlierInstance() else { return }
         let delegate = AppDelegate()
         application.delegate = delegate
         withExtendedLifetime(delegate) {
             application.run()
+        }
+    }
+
+    @MainActor
+    private static func hasEarlierInstance() -> Bool {
+        let current = NSRunningApplication.current
+        guard let id = Bundle.main.bundleIdentifier else { return false }
+        return NSRunningApplication.runningApplications(withBundleIdentifier: id).contains { app in
+            guard !app.isTerminated, app.processIdentifier != current.processIdentifier else { return false }
+            if let start = current.launchDate, let otherStart = app.launchDate, start != otherStart {
+                return otherStart < start
+            }
+            return app.processIdentifier < current.processIdentifier
         }
     }
 }

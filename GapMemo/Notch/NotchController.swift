@@ -34,7 +34,10 @@ final class NotchController: NSObject, NSWindowDelegate {
         )
         super.init()
         panel.level = .statusBar
-        panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .ignoresCycle]
+        // Keep the panel anchored to the notch during the system’s Show Desktop animation.
+        panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .ignoresCycle, .stationary]
+        // SwiftUI animates the panel content when AppKit orders the window in or out.
+        panel.animationBehavior = .none
         panel.isOpaque = false
         panel.backgroundColor = .clear
         panel.hasShadow = true
