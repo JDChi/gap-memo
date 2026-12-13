@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		208496C7E9AB9679EBE5911E /* MemoEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95E0E9139E8D49EA4DE88BB0 /* MemoEditor.swift */; };
+		44BFD26ED48A0748B0DD23FE /* GapMemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A45FD524D19B7B16F1CE8C42 /* GapMemoApp.swift */; };
+		4C0D80CA1D321CD283C86824 /* HoverState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C8403E8A89A70D91D4B83F /* HoverState.swift */; };
+		5B5BAE18EACC5279382F568B /* MemoDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8BC4BFB3F96C9C4F6C5C83 /* MemoDocument.swift */; };
+		604E387C5DF902F227E2DBFB /* MemoPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069948C1E7B721915DF40B35 /* MemoPanelView.swift */; };
+		657D3F4B4BC5FABB117B9C8D /* MemoPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B396F7FCBC1E6878D42E6C /* MemoPanel.swift */; };
+		7AD5F6DB7AFDB37D7A905A8D /* HoverState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C8403E8A89A70D91D4B83F /* HoverState.swift */; };
+		AA1BC5AA712958E6D5AB0C3B /* MemoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362B87CEF2DD91CC23A1383B /* MemoStore.swift */; };
+		D8A9221838867EB03478F497 /* NotchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DBA470B60E3ECE213FEAD71 /* NotchController.swift */; };
+		DD1E0E706801DE5AA2C7F92E /* HoverStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F30EC7A05C2599057D80FE /* HoverStateTests.swift */; };
+		DD3B7A29B898C99DE28B2D09 /* MemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D58508CC29B79E6490088347 /* MemoTests.swift */; };
+		EC08670F094848F0E370A109 /* NotchGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057EAE896ED0852EB561B873 /* NotchGeometry.swift */; };
+		EDA8FC94FC42B44D6A735F53 /* MemoDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8BC4BFB3F96C9C4F6C5C83 /* MemoDocument.swift */; };
+		F96A63FC8A21A3881F8FBBAB /* MemoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362B87CEF2DD91CC23A1383B /* MemoStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		057EAE896ED0852EB561B873 /* NotchGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchGeometry.swift; sourceTree = "<group>"; };
+		069948C1E7B721915DF40B35 /* MemoPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoPanelView.swift; sourceTree = "<group>"; };
+		136DC9F9745C78D142A85E08 /* GapMemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GapMemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		29F30EC7A05C2599057D80FE /* HoverStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoverStateTests.swift; sourceTree = "<group>"; };
+		362B87CEF2DD91CC23A1383B /* MemoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoStore.swift; sourceTree = "<group>"; };
+		65B396F7FCBC1E6878D42E6C /* MemoPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoPanel.swift; sourceTree = "<group>"; };
+		68C8403E8A89A70D91D4B83F /* HoverState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoverState.swift; sourceTree = "<group>"; };
+		7A8BC4BFB3F96C9C4F6C5C83 /* MemoDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoDocument.swift; sourceTree = "<group>"; };
+		7DBA470B60E3ECE213FEAD71 /* NotchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchController.swift; sourceTree = "<group>"; };
+		7ED333AC203EF6D0CE9FB513 /* GapMemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GapMemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		95E0E9139E8D49EA4DE88BB0 /* MemoEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoEditor.swift; sourceTree = "<group>"; };
+		A45FD524D19B7B16F1CE8C42 /* GapMemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GapMemoApp.swift; sourceTree = "<group>"; };
+		D58508CC29B79E6490088347 /* MemoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		017436311D083F68E45EC5A9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A45FD524D19B7B16F1CE8C42 /* GapMemoApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		09F2D03E16D2CC8695CBD40C /* GapMemo */ = {
+			isa = PBXGroup;
+			children = (
+				017436311D083F68E45EC5A9 /* App */,
+				209A40B59AF4A2CD2E868767 /* Design */,
+				F52332C33E27CF98E9068A1C /* Memo */,
+				8C619574FB478F5D29F60A6B /* Notch */,
+			);
+			path = GapMemo;
+			sourceTree = "<group>";
+		};
+		209A40B59AF4A2CD2E868767 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				069948C1E7B721915DF40B35 /* MemoPanelView.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		4E93E955A81DC5C6C7091AB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7ED333AC203EF6D0CE9FB513 /* GapMemo.app */,
+				136DC9F9745C78D142A85E08 /* GapMemoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		89FF762FCFB12DD0AF461069 /* GapMemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				29F30EC7A05C2599057D80FE /* HoverStateTests.swift */,
+				D58508CC29B79E6490088347 /* MemoTests.swift */,
+			);
+			path = GapMemoTests;
+			sourceTree = "<group>";
+		};
+		8C619574FB478F5D29F60A6B /* Notch */ = {
+			isa = PBXGroup;
+			children = (
+				68C8403E8A89A70D91D4B83F /* HoverState.swift */,
+				65B396F7FCBC1E6878D42E6C /* MemoPanel.swift */,
+				7DBA470B60E3ECE213FEAD71 /* NotchController.swift */,
+				057EAE896ED0852EB561B873 /* NotchGeometry.swift */,
+			);
+			path = Notch;
+			sourceTree = "<group>";
+		};
+		EDD3997EE01F0C22D2BB2868 = {
+			isa = PBXGroup;
+			children = (
+				09F2D03E16D2CC8695CBD40C /* GapMemo */,
+				89FF762FCFB12DD0AF461069 /* GapMemoTests */,
+				4E93E955A81DC5C6C7091AB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F52332C33E27CF98E9068A1C /* Memo */ = {
+			isa = PBXGroup;
+			children = (
+				7A8BC4BFB3F96C9C4F6C5C83 /* MemoDocument.swift */,
+				95E0E9139E8D49EA4DE88BB0 /* MemoEditor.swift */,
+				362B87CEF2DD91CC23A1383B /* MemoStore.swift */,
+			);
+			path = Memo;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		87E9D300D9557510D3A71F8E /* GapMemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5CCA2A50B8DB9D0C05221E5D /* Build configuration list for PBXNativeTarget "GapMemo" */;
+			buildPhases = (
+				B067A9ADE9120BA2B2966C45 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GapMemo;
+			packageProductDependencies = (
+			);
+			productName = GapMemo;
+			productReference = 7ED333AC203EF6D0CE9FB513 /* GapMemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A3B6A95B3E4923F8C7B0FBD6 /* GapMemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0D439CBE3DEC2DD1EF376D0E /* Build configuration list for PBXNativeTarget "GapMemoTests" */;
+			buildPhases = (
+				5F23E92A329CC986918B6A0D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GapMemoTests;
+			packageProductDependencies = (
+			);
+			productName = GapMemoTests;
+			productReference = 136DC9F9745C78D142A85E08 /* GapMemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7B16B4104BE0364ED8783777 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					87E9D300D9557510D3A71F8E = {
+						ProvisioningStyle = Automatic;
+					};
+					A3B6A95B3E4923F8C7B0FBD6 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5319E50705FBBC0486C1169C /* Build configuration list for PBXProject "GapMemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = EDD3997EE01F0C22D2BB2868;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4E93E955A81DC5C6C7091AB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				87E9D300D9557510D3A71F8E /* GapMemo */,
+				A3B6A95B3E4923F8C7B0FBD6 /* GapMemoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5F23E92A329CC986918B6A0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C0D80CA1D321CD283C86824 /* HoverState.swift in Sources */,
+				DD1E0E706801DE5AA2C7F92E /* HoverStateTests.swift in Sources */,
+				EDA8FC94FC42B44D6A735F53 /* MemoDocument.swift in Sources */,
+				F96A63FC8A21A3881F8FBBAB /* MemoStore.swift in Sources */,
+				DD3B7A29B898C99DE28B2D09 /* MemoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B067A9ADE9120BA2B2966C45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44BFD26ED48A0748B0DD23FE /* GapMemoApp.swift in Sources */,
+				7AD5F6DB7AFDB37D7A905A8D /* HoverState.swift in Sources */,
+				5B5BAE18EACC5279382F568B /* MemoDocument.swift in Sources */,
+				208496C7E9AB9679EBE5911E /* MemoEditor.swift in Sources */,
+				657D3F4B4BC5FABB117B9C8D /* MemoPanel.swift in Sources */,
+				604E387C5DF902F227E2DBFB /* MemoPanelView.swift in Sources */,
+				AA1BC5AA712958E6D5AB0C3B /* MemoStore.swift in Sources */,
+				D8A9221838867EB03478F497 /* NotchController.swift in Sources */,
+				EC08670F094848F0E370A109 /* NotchGeometry.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		062991E6BC5BDFC399EAFE65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		5A8390E8FA4F5267BB8DE139 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7AA2831E053430F60B3826F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gapmemo.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8D9C7BE12A79757013158176 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = GapMemo/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gapmemo.app;
+				SDKROOT = macosx;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Release;
+		};
+		A1C290CF0A450A2FBF059DA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gapmemo.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C9F9A457CE213F7407613E40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = GapMemo/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gapmemo.app;
+				SDKROOT = macosx;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0D439CBE3DEC2DD1EF376D0E /* Build configuration list for PBXNativeTarget "GapMemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1C290CF0A450A2FBF059DA7 /* Debug */,
+				7AA2831E053430F60B3826F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5319E50705FBBC0486C1169C /* Build configuration list for PBXProject "GapMemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A8390E8FA4F5267BB8DE139 /* Debug */,
+				062991E6BC5BDFC399EAFE65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5CCA2A50B8DB9D0C05221E5D /* Build configuration list for PBXNativeTarget "GapMemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9F9A457CE213F7407613E40 /* Debug */,
+				8D9C7BE12A79757013158176 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7B16B4104BE0364ED8783777 /* Project object */;
+}

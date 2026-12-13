@@ -1,0 +1,45 @@
+name: GapMemo
+options:
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    CODE_SIGN_STYLE: Automatic
+targets:
+  GapMemo:
+    type: application
+    platform: macOS
+    sources:
+      - path: GapMemo
+        excludes:
+          - Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gapmemo.app
+        INFOPLIST_FILE: GapMemo/Resources/Info.plist
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+      configs:
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+  GapMemoTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - GapMemoTests
+      - GapMemo/Memo/MemoDocument.swift
+      - GapMemo/Memo/MemoStore.swift
+      - GapMemo/Notch/HoverState.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gapmemo.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  GapMemo:
+    build:
+      targets:
+        GapMemo: all
+        GapMemoTests: [test]
+    test:
+      targets: [GapMemoTests]
