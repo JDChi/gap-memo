@@ -12,7 +12,11 @@
 
 支持搭载 Apple 芯片、内建屏幕带刘海且运行 macOS 14 或更新版本的 MacBook。
 
-![Gap Memo 操作演示](docs/media/gap-memo.gif)
+## 操作演示
+
+https://github.com/user-attachments/assets/146e6335-569c-456a-99ac-89df111c39f4
+
+[打开 H.264 兼容版 MP4](docs/media/gap-memo.mp4)
 
 ## 安装
 
