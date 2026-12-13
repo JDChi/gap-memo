@@ -4,3 +4,6 @@ xcuserdata/
 *.xcuserstate
 .DS_Store
 /dist/
+
+# 本地磁盘映像
+*.dmg

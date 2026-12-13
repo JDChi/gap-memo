@@ -18,6 +18,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.gapmemo.app
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
         INFOPLIST_FILE: GapMemo/Resources/Info.plist
         SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
       configs:

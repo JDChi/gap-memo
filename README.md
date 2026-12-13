@@ -1,24 +1,35 @@
 # Gap Memo
 
-Gap Memo 是一款从 MacBook 屏幕刘海展开的本地便签。运行后，它没有 Dock 图标和菜单栏图标。支持 macOS 14 及更新版本，需要带内建刘海的 MacBook。
+藏在 MacBook 刘海里的极简便签。
+
+[![最新版本](https://img.shields.io/github/v/release/JDChi/gap-memo?display_name=tag&label=%E7%89%88%E6%9C%AC)](https://github.com/JDChi/gap-memo/releases/latest)
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-222222)
+![Apple Silicon](https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-Apple%20Silicon-222222)
+
+把指针移到刘海即可查看，点击正文即可编辑。应用没有 Dock 图标和菜单栏图标。
+
+[**下载 Gap Memo（DMG）**](https://github.com/JDChi/gap-memo/releases/latest/download/GapMemo.dmg)
+
+支持搭载 Apple 芯片、内建屏幕带刘海且运行 macOS 14 或更新版本的 MacBook。
+
+![Gap Memo 操作演示](docs/media/gap-memo.gif)
+
+## 安装
+
+1. 打开下载的 `GapMemo.dmg`。
+2. 把 `GapMemo.app` 拖入「应用程序」，再从「应用程序」打开。
+3. 将指针停在刘海约 200 毫秒，便签会向下展开。
+
+目前的发行版采用 ad-hoc 签名，未经 Apple 公证。首次打开时，macOS 可能提示无法验证开发者。确认文件来自本项目的 GitHub Releases。尝试打开一次后，前往「系统设置 → 隐私与安全性」选择「仍要打开」。[发行页](https://github.com/JDChi/gap-memo/releases) · [Apple 官方说明](https://support.apple.com/zh-cn/102445)
 
 ## 使用
 
-- 把指针停在刘海约 200 毫秒，黑色面板会向下展开。预览时把指针移出面板约 300 毫秒，面板会收起。
-- 点击正文开始编辑。编辑期间移开指针仍可继续输入，按 Esc 或点击面板外结束编辑。中文正在组字时，Esc 先由输入法处理。
-- 点击标签切换便签，悬停标签可查看完整首行。点击「＋」新建并编辑，最多六张。
-- 从「···」菜单删除当前便签或退出。删除最后一张会留下一张新的空白便签。
+- 悬停时只预览，移开约 300 毫秒收起。点进正文后可以把指针移开继续输入，按 Esc 或点击面板外结束编辑。
+- 点击标签切换便签，悬停标签可查看完整首行。「＋」新建便签，最多六张。「···」菜单可删除便签或退出。
+- 便签自动保存在本机的 `~/Library/Application Support/GapMemo/memos.json`。
 
-便签保存在 `~/Library/Application Support/GapMemo/memos.json`。出现保存错误时，面板会保留当前文字，可以点击「重试」。
+## 更新
 
-## 构建与测试
+从「···」菜单退出 Gap Memo，下载最新 DMG，再将新版本拖入「应用程序」并替换旧应用。新版本会继续读取同一份本地便签。
 
-用 Xcode 26 打开 `GapMemo.xcodeproj`，选择 `GapMemo` scheme 运行或测试。现有工程可直接使用。修改文件结构后，可用 XcodeGen 和 `project.yml` 重新生成工程。
-
-```sh
-xcodebuild -project GapMemo.xcodeproj -scheme GapMemo \
-  -destination 'platform=macOS' -derivedDataPath .build/DevDerivedData \
-  CODE_SIGNING_ALLOWED=NO test
-```
-
-需求和实机验收见[产品说明](docs/product.md)。模块分工和文件格式见[架构说明](docs/architecture.md)。
+开发与发布流程见 [AGENTS.md](AGENTS.md)。更多细节见[产品说明](docs/product.md)和[架构说明](docs/architecture.md)。
