@@ -26,3 +26,28 @@ import Testing
     _ = state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .seconds(5))
     #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(5200)) == .show)
 }
+
+@Test func spaceChangeClearsPendingHoverWhenPointerIsOutsideTrigger() {
+    var state = HoverState()
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .zero) == nil)
+    state.dismiss(waitForExit: false)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(300)) == nil)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(499)) == nil)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(500)) == .show)
+}
+
+@Test(arguments: [false, true])
+func spaceChangeFromOpenPanelRearmsAfterPointerLeavesTrigger(editing: Bool) {
+    var state = HoverState()
+    _ = state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .zero)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(200)) == .show)
+    if editing { state.beginEditing() }
+
+    state.dismiss(waitForExit: true)
+    #expect(state.phase == .hidden)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(500)) == nil)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(800)) == nil)
+    _ = state.sample(inTrigger: false, inPanel: false, isHeld: false, now: .milliseconds(900))
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .seconds(1)) == nil)
+    #expect(state.sample(inTrigger: true, inPanel: false, isHeld: false, now: .milliseconds(1200)) == .show)
+}

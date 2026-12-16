@@ -44,9 +44,9 @@ nonisolated struct HoverState {
         deadline = nil
     }
 
-    mutating func dismiss() {
+    mutating func dismiss(waitForExit: Bool = true) {
         phase = .hidden
-        waitForExit = true
+        self.waitForExit = waitForExit
         deadline = nil
     }
 
